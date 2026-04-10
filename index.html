@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insulin Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-card">
+        <h2>Insulin NPH Calculator</h2>
+        <h3>Glucocorticoid Induced Hyperglyemia</h3>
+
+        <div class="input-group">
+            <label for="tdd">Total Daily Dose (units)</label>
+            <input type="number" id="tdd" placeholder="Enter units...">
+        </div>
+
+        <div class="input-group">
+            <label for="steroidDose">Steroid Dose (mg)</label>
+            <input type="number" id="steroidDose" placeholder="Enter mg...">
+        </div>
+
+        <div class="radio-group">
+            <label>Steroid Type:</label>
+            <div class="radio-option">
+                <input type="radio" id="prednisone" name="steroidType" value="prednisone" checked>
+                <label for="prednisone" style="display:inline; font-weight:normal;">Prednisone</label>
+            </div>
+            <div class="radio-option">
+                <input type="radio" id="dexamethasone" name="steroidType" value="dexamethasone">
+                <label for="dexamethasone" style="display:inline; font-weight:normal;">Dexamethasone</label>
+            </div>
+        </div>
+
+        <button onclick="calculateDose()">Calculate</button>
+
+        <div id="ratio" class="result">
+            Ratio will appear here.
+        </div>
+
+        <div id="result" class="result">
+            Result will appear here.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
